@@ -1,4 +1,5 @@
 import 'package:fitness_app/features/home/presentation/home_page.dart';
+import 'package:fitness_app/features/session/presentation/session_page.dart';
 import 'package:fitness_app/shared/widgets/nav/bottom_nav.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
@@ -27,9 +28,8 @@ GoRouter buildRouter() {
               GoRoute(
                 path: '/session',
                 name: AppRoute.session.name,
-                pageBuilder: (context, state) => const NoTransitionPage(
-                  child: Scaffold(body: Center(child: Text('Session page'))),
-                ),
+                pageBuilder: (context, state) =>
+                    const NoTransitionPage(child: SessionPage()),
               ),
             ],
           ),
